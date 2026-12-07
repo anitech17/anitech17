@@ -38,34 +38,33 @@ learning:  System design (LLD and HLD) and scalable architecture
 27 months, told the way engineers tell stories: as a commit history. Promotions are tagged like releases.
 
 ```mermaid
-%%{init: {'theme': 'base', 'gitGraph': {'mainBranchName': 'career', 'showCommitLabel': true}, 'themeVariables': {'git0': '#F2B544', 'git1': '#3CC7B4', 'git2': '#6EA8FE', 'git3': '#3CC7B4', 'git4': '#C792EA', 'git5': '#F2B544', 'tagLabelBackground': '#F2B544', 'tagLabelColor': '#1B1406', 'tagLabelBorder': '#F2B544', 'commitLabelFontSize': '13px'}}}%%
 gitGraph
   commit id: "Joined Tudip" tag: "Associate, Sep 2024"
   branch great-hr
-  commit id: "Asset management, ~500 users"
-  checkout career
+  commit id: "Asset management, 500 users"
+  checkout main
   merge great-hr
   branch vitalcare
-  commit id: "React to backend ownership"
+  commit id: "React to backend owner"
   commit id: "Multi-Patient Consultation"
   commit id: "AI SOAP notes"
-  checkout career
+  checkout main
   merge vitalcare tag: "Band L1, Dec 2025"
   branch vitalcare-databricks
   commit id: "Unity Catalog pipeline"
-  commit id: "Analytics for 770+ facilities"
-  checkout career
+  commit id: "Analytics, 770 facilities"
+  checkout main
   merge vitalcare-databricks
   branch devshield
-  commit id: "Demo env in 20-25 days"
-  commit id: "Scoring ~20% faster"
+  commit id: "Demo env in 25 days"
+  commit id: "Scoring 20pct faster"
   commit id: "Stripe, RBAC, reports"
-  checkout career
+  checkout main
   merge devshield tag: "Band L3, Sep 2026"
   branch databricks-ai
   commit id: "Leading a team of 5"
   commit id: "Support automation live"
-  commit id: "AI ticket assistant" type: HIGHLIGHT tag: "HEAD"
+  commit id: "AI ticket assistant" tag: "HEAD"
 ```
 
 | When | Chapter | What changed |
@@ -173,8 +172,11 @@ gitGraph
 ## 📈 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anitech17&show_icons=true&hide_border=true&bg_color=0F1A2B&title_color=F2B544&icon_color=3CC7B4&text_color=EAF0F7&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anitech17&layout=compact&hide_border=true&bg_color=0F1A2B&title_color=F2B544&text_color=EAF0F7&langs_count=6" alt="Top languages" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Contribution history" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most-committed languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=anitech17&hide_border=true&background=0F1A2B&ring=F2B544&fire=F2B544&currStreakLabel=3CC7B4&sideLabels=EAF0F7&currStreakNum=EAF0F7&sideNums=EAF0F7&dates=93A6BF" alt="GitHub streak" />
