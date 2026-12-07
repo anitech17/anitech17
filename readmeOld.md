@@ -94,3 +94,6 @@ I've worked across **enterprise SaaS platforms**, **healthcare applications**, *
 ---
 
 <p align="center"><i>Always open to interesting problems, collaborative teams, and opportunities to grow as a full stack + AI engineer.</i></p>
+
+
+"--njc-ksnc---snc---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-sdh-dnc-dnc-dcn"
