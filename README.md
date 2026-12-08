@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://anitech17.github.io/animesh-pandey/"><img src="https://img.shields.io/badge/Portfolio-F2B544?style=for-the-badge&logo=githubpages&logoColor=1B1406" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/animesh-pandey-823867205/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/animesh-pandey-full-stack/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:animeshpandey1726@gmail.com"><img src="https://img.shields.io/badge/Email-3CC7B4?style=for-the-badge&logo=gmail&logoColor=0F1A2B" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Based_in-Pune,_India-1C2D48?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Pune, India" />
 </p>
